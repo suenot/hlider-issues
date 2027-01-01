@@ -8,6 +8,10 @@ This repository is the public place for bug reports, ideas and the roadmap. The 
 - **What comes next:** the [roadmap](https://github.com/suenot/hlider-issues/issues/1).
 - **Your message should not be public:** write to the address on the [support page](https://hlider.com/en/support).
 
+## Downloads
+
+Word suggestions for Hlider on Android come from small separate apps, the dictionaries: English, Russian and Czech. Download and install them from the page [Word suggestions for Hlider on Android](https://hlider.com/en/dictionaries). The same files with their checksums are in the [releases](https://github.com/suenot/hlider-issues/releases). They need Hlider 3.1 or newer.
+
 ## What to write in a bug report
 
 - The model of the phone or tablet and the version of its system.
